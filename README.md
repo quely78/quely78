@@ -61,23 +61,4 @@ Vim do design e do front-end, e isso mudou o jeito como eu testo: além de checa
   <img alt="Photoshop" title="Photoshop" width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/photoshop/photoshop-original.svg"/>
 </p>
 
-## 📂 Projeto em destaque
-
-### [closet.exe](https://github.com/quely78/closet.exe)
-
-Closet digital: cadastre suas roupas, combine peças e descubra se o look combina.
-React, TypeScript, Supabase e um modelo próprio de combinação em Python.
-
-**Qualidade no projeto:**
-- ✅ Requisitos documentados em `docs/`
-- ✅ Testes de banco de dados com **pgTAP** (incluindo as regras de acesso/RLS)
-- ✅ Pipeline de CI com **GitHub Actions**
-- 🚧 Plano de teste e casos de teste ligados aos requisitos
-- 🚧 Testes unitários das regras de combinação com **Vitest**
-- 🚧 Testes E2E e de acessibilidade com **Playwright** + **axe-core**
-
-## 💜 Comunidade
-
-Sou voluntária na **Manas Tech**, comunidade que conecta e fortalece mulheres na tecnologia, onde contribuo com design e conteúdo. Acredito que tecnologia e comunidade andam juntas e quero ajudar a construir uma área mais diversa e inclusiva.
-
 <img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=ff13f0&height=120&section=footer"/>
