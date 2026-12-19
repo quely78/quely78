@@ -9,7 +9,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/alice-sombra-764855243"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://github.com/quely78/Portfolio-Alice"><img src="https://img.shields.io/badge/Portfólio-ff13f0?style=for-the-badge&logo=github&logoColor=white" alt="Portfólio"></a>
+  <a href="https://alice-sombra.vercel.app/"><img src="https://img.shields.io/badge/Portfólio-ff13f0?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfólio"></a>
 </p>
 
 ## 🔍 Sobre mim
