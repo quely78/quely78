@@ -1,18 +1,22 @@
-<img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=ff13f0&height=120&section=header"/>
-
-<h1 align="center">👩🏻‍💻 Alice Sombra</h1>
-
 <p align="center">
-  <b><code>QA em formação · Testes manuais e automatizados · Acessibilidade · Background em Design</code></b><br>
-  Ciência da Computação · Manaus/AM
+  <img src="banner.png" alt="Alice Sombra: banner em pixel art rosa, QA em formação" width="100%" />
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/alice-sombra-764855243"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://alice-sombra.vercel.app/"><img src="https://img.shields.io/badge/Portfólio-ff13f0?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfólio"></a>
+  <img src="https://img.shields.io/badge/Ciência_da_Computação-Estudante-D65CC8?style=flat-square&labelColor=1E1022" alt="Estudante de Ciência da Computação" />
+  <img src="https://img.shields.io/badge/Foco-Qualidade_de_Software-FF13F0?style=flat-square&labelColor=1E1022" alt="Foco em Qualidade de Software" />
+  <img src="https://img.shields.io/badge/Base-Manaus%2FAM-D65CC8?style=flat-square&labelColor=1E1022" alt="Manaus/AM" />
 </p>
 
-## 🔍 Sobre mim
+<p align="center">
+  <a href="https://www.linkedin.com/in/alice-sombra-764855243"><img src="https://img.shields.io/badge/LinkedIn-Conectar-B0389F?style=flat-square&logo=linkedin&logoColor=white&labelColor=1E1022" alt="LinkedIn" /></a>
+  <a href="https://alice-sombra.vercel.app/"><img src="https://img.shields.io/badge/Portfólio-Visitar-B0389F?style=flat-square&logo=vercel&logoColor=white&labelColor=1E1022" alt="Portfólio" /></a>
+  <a href="https://github.com/quely78?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Repositórios-B0389F?style=flat-square&logo=github&logoColor=white&labelColor=1E1022" alt="Repositórios" /></a>
+</p>
+
+---
+
+## ✦ Sobre mim
 
 Sou estudante de Ciência da Computação, tenho formação técnica em Informática e estou construindo minha carreira em **Qualidade de Software (QA)**.
 
@@ -26,68 +30,52 @@ Vim do design e do front-end, e isso mudou o jeito como eu testo: além de checa
 - **Automação:** testes unitários, E2E e de API rodando no CI com GitHub Actions
 - **Acessibilidade e usabilidade:** checagem de WCAG, contraste, navegação por teclado e leitores de tela
 
-## 🛠️ Ferramentas e tecnologias
+## 🛠 Ferramentas e tecnologias
 
-**Testes e qualidade**
-
-![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
-![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white)
-![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
-![pgTAP](https://img.shields.io/badge/pgTAP-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Gherkin](https://img.shields.io/badge/Gherkin-23D96C?style=flat-square&logo=cucumber&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-
-**Front-end e mobile**
+### Testes e qualidade
 
 <p>
-  <img alt="HTML" title="HTML" width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg"/>&nbsp;
-  <img alt="CSS" title="CSS" width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg"/>&nbsp;
-  <img alt="JavaScript" title="JavaScript" width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg"/>&nbsp;
-  <img alt="TypeScript" title="TypeScript" width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg"/>&nbsp;
-  <img alt="React" title="React" width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg"/>&nbsp;
-  <img alt="React Native" title="React Native" width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg"/>&nbsp;
-  <img alt="Next.js" title="Next.js" width="30px" src="https://cdn.simpleicons.org/nextdotjs/000000/ffffff"/>&nbsp;
-  <img alt="Expo" title="Expo" width="30px" src="https://cdn.simpleicons.org/expo/000000/ffffff"/>&nbsp;
-  <img alt="Vite" title="Vite" width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vitejs/vitejs-original.svg"/>&nbsp;
-  <img alt="Tailwind" title="Tailwind" width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg"/>&nbsp;
-  <img alt="TanStack Query" title="TanStack Query" width="30px" src="https://cdn.simpleicons.org/reactquery"/>&nbsp;
-  <img alt="Zustand" title="Zustand" width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/zustand/zustand-original.svg"/>&nbsp;
-  <img alt="React Hook Form" title="React Hook Form" width="30px" src="https://cdn.simpleicons.org/reacthookform"/>&nbsp;
-  <img alt="Zod" title="Zod" width="30px" src="https://cdn.simpleicons.org/zod"/>
+  <img src="https://skillicons.dev/icons?i=vitest,postman,githubactions&theme=dark" alt="Vitest, Postman, GitHub Actions" />
 </p>
 
-**Back-end e dados**
+`Playwright` · `Vitest` · `pytest` · `Postman` · `pgTAP` · `Gherkin` · `GitHub Actions`
+
+### Front-end e mobile
 
 <p>
-  <img alt="Python" title="Python" width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg"/>&nbsp;
-  <img alt="Java" title="Java" width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg"/>&nbsp;
-  <img alt="PHP" title="PHP" width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg"/>&nbsp;
-  <img alt="Firebase" title="Firebase" width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/firebase/firebase-original.svg"/>&nbsp;
-  <img alt="Supabase" title="Supabase" width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/supabase/supabase-original.svg"/>&nbsp;
-  <img alt="MySQL" title="MySQL" width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg"/>&nbsp;
-  <img alt="Google Maps API" title="Google Maps API" width="30px" src="https://cdn.simpleicons.org/googlemaps"/>&nbsp;
-  <img alt="Git" title="Git" width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg"/>&nbsp;
-  <img alt="GitHub" title="GitHub" width="30px" src="https://cdn.simpleicons.org/github/000000/ffffff"/>&nbsp;
-  <img alt="Vercel" title="Vercel" width="30px" src="https://cdn.simpleicons.org/vercel/000000/ffffff"/>
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,vite,tailwind&theme=dark" alt="HTML, CSS, JavaScript, TypeScript, React, Next.js, Vite, Tailwind" />
 </p>
 
-**Produto e design**
+`HTML` · `CSS` · `JavaScript` · `TypeScript` · `React` · `React Native` · `Next.js` · `Expo` · `Vite` · `Tailwind`  
+`TanStack Query` · `Zustand` · `React Hook Form` · `Zod`
+
+### Back-end e dados
 
 <p>
-  <img alt="Figma" title="Figma" width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-original.svg"/>
+  <img src="https://skillicons.dev/icons?i=python,java,php,firebase,supabase,mysql,git,github,vercel&theme=dark" alt="Python, Java, PHP, Firebase, Supabase, MySQL, Git, GitHub, Vercel" />
 </p>
 
-Backlog · Sprints · User stories · Design system · Identidade visual · Protótipos em HTML
+`Python` · `Java` · `PHP` · `Firebase` · `Supabase` · `MySQL` · `Google Maps API` · `Git` · `GitHub` · `Vercel`
 
-**Arte e jogos**
+### Produto, design e arte
 
 <p>
-  <img alt="Illustrator" title="Illustrator" width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/illustrator/illustrator-plain.svg"/>&nbsp;
-  <img alt="Photoshop" title="Photoshop" width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/photoshop/photoshop-original.svg"/>&nbsp;
-  <img alt="Krita" title="Krita" width="30px" src="https://cdn.simpleicons.org/krita"/>&nbsp;
-  <img alt="Construct 3" title="Construct 3" width="30px" src="https://cdn.simpleicons.org/construct3"/>&nbsp;
-  <img alt="GameMaker" title="GameMaker" width="30px" src="https://cdn.simpleicons.org/gamemaker/000000/ffffff"/>
+  <img src="https://skillicons.dev/icons?i=figma,ps,ai&theme=dark" alt="Figma, Photoshop, Illustrator" />
 </p>
 
-<img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=ff13f0&height=120&section=footer"/>
+**Produto:** `Backlog` · `Sprints` · `User stories` · `Design system` · `Identidade visual` · `Protótipos em HTML`  
+**Arte e jogos:** `Figma` · `Photoshop` · `Illustrator` · `Krita` · `Construct 3` · `GameMaker`
+
+## ☾ Explorando agora
+
+- Ligar plano de teste e casos de teste diretamente aos requisitos
+- Testes unitários das regras de combinação com **Vitest**
+- Testes E2E e de acessibilidade com **Playwright** + **axe-core**
+- Um modelo próprio de combinação de roupas em **Python** (FashionCLIP + PyTorch)
+
+---
+
+<p align="center">
+  <strong>✦ Testar · Entender · Melhorar ✦</strong><br />
+  <sub>Obrigada pela visita!</sub>
+</p>
