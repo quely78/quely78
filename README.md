@@ -14,6 +14,10 @@
   <a href="https://github.com/quely78?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Repositórios-B0389F?style=flat-square&logo=github&logoColor=white&labelColor=1E1022" alt="Repositórios" /></a>
 </p>
 
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=quely78&style=flat-square&color=B0389F&labelColor=1E1022&label=Visitas+no+perfil" alt="Visitas no perfil" />
+</p>
+
 ---
 
 ## ✦ Sobre mim
