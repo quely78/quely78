@@ -66,13 +66,6 @@ Vim do design e do front-end, e isso mudou o jeito como eu testo: além de checa
 **Produto:** `Backlog` · `Sprints` · `User stories` · `Design system` · `Identidade visual` · `Protótipos em HTML`  
 **Arte e jogos:** `Figma` · `Photoshop` · `Illustrator` · `Krita` · `Construct 3` · `GameMaker`
 
-## ☾ Explorando agora
-
-- Ligar plano de teste e casos de teste diretamente aos requisitos
-- Testes unitários das regras de combinação com **Vitest**
-- Testes E2E e de acessibilidade com **Playwright** + **axe-core**
-- Um modelo próprio de combinação de roupas em **Python** (FashionCLIP + PyTorch)
-
 ---
 
 <p align="center">
