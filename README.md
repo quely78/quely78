@@ -74,7 +74,7 @@ Vim do design e do front-end, e isso mudou o jeito como eu testo: além de checa
 
 <table>
 <tr>
-<td width="33%" valign="top" align="center">
+<td width="50%" valign="top" align="center">
 
 **[closet.exe](https://github.com/quely78/closet.exe)**
 
@@ -83,7 +83,7 @@ Vim do design e do front-end, e isso mudou o jeito como eu testo: além de checa
 <sub>Closet digital: cadastre suas roupas, combine peças e descubra se o look combina. Tem testes de banco com pgTAP e CI com GitHub Actions.</sub>
 
 </td>
-<td width="33%" valign="top" align="center">
+<td width="50%" valign="top" align="center">
 
 **[SemeAR](https://github.com/quely78/semear-backend)**
 
@@ -92,7 +92,9 @@ Vim do design e do front-end, e isso mudou o jeito como eu testo: além de checa
 <sub>API de plantios com calendário agrícola, que avisa quando o plantio está fora da época ideal. Com testes automatizados.</sub>
 
 </td>
-<td width="33%" valign="top" align="center">
+</tr>
+<tr>
+<td width="50%" valign="top" align="center">
 
 **[Arrumaí](https://github.com/KarolayneDevs/Arrumai_Site)**
 
@@ -101,11 +103,17 @@ Vim do design e do front-end, e isso mudou o jeito como eu testo: além de checa
 <sub>Plataforma que conecta quem precisa de documentação técnica a uma equipe que cria, revisa e padroniza documentos. Projeto em equipe.</sub>
 
 </td>
+<td width="50%" valign="top" align="center">
+
+**[Portfólio](https://alice-sombra.vercel.app/)**
+
+<img src="assets/projetos/portfolio.png" alt="Portfólio"/>
+
+<sub>Meu portfólio, com projetos, experiência e formulário de contato validado. [Ver código](https://github.com/quely78/Portfolio-Alice).</sub>
+
+</td>
 </tr>
 </table>
-
-- [Portfólio](https://alice-sombra.vercel.app/)
-- [Residuum](https://residuum-project.vercel.app/)
 
 ---
 
