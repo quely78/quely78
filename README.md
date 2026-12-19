@@ -68,6 +68,57 @@ Vim do design e do front-end, e isso mudou o jeito como eu testo: além de checa
 
 ---
 
+<div align="center">
+  <img src="assets/titulos/projetos.png" alt="Projetos" height="40"/>
+</div>
+
+<table>
+<tr>
+<td width="33%" valign="top" align="center">
+
+**[closet.exe](https://github.com/quely78/closet.exe)**
+
+<img src="assets/projetos/closet-exe.png" alt="closet.exe"/>
+
+<sub>Closet digital: cadastre suas roupas, combine peças e descubra se o look combina. Tem testes de banco com pgTAP e CI com GitHub Actions.</sub>
+
+</td>
+<td width="33%" valign="top" align="center">
+
+**[SemeAR](https://github.com/quely78/semear-backend)**
+
+<img src="assets/projetos/semear.png" alt="SemeAR"/>
+
+<sub>API de plantios com calendário agrícola, que avisa quando o plantio está fora da época ideal. Com testes automatizados.</sub>
+
+</td>
+<td width="33%" valign="top" align="center">
+
+**[Arrumaí](https://github.com/KarolayneDevs/Arrumai_Site)**
+
+<img src="assets/projetos/arrumai.png" alt="Arrumaí"/>
+
+<sub>Plataforma que conecta quem precisa de documentação técnica a uma equipe que cria, revisa e padroniza documentos. Projeto em equipe.</sub>
+
+</td>
+</tr>
+</table>
+
+- [Portfólio](https://alice-sombra.vercel.app/)
+- [Residuum](https://residuum-project.vercel.app/)
+
+---
+
+<div align="center">
+  <img src="assets/titulos/atividade.png" alt="Atividade" height="40"/>
+</div>
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/quely78/quely78/gatinho/gatinho.svg" alt="Gatinho caçando os bugs dos meus commits"/>
+</div>
+
+---
+
 <p align="center">
   <strong>✦ Testar · Entender · Melhorar ✦</strong><br />
   <sub>Obrigada pela visita!</sub>
