@@ -42,16 +42,11 @@ Vim do design e do front-end, e isso mudou o jeito como eu testo: além de checa
   <img src="https://skillicons.dev/icons?i=vitest,postman,githubactions&theme=dark" alt="Vitest, Postman, GitHub Actions" />
 </p>
 
-`Playwright` · `Vitest` · `pytest` · `Postman` · `pgTAP` · `Gherkin` · `GitHub Actions`
-
 ### Front-end e mobile
 
 <p>
   <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,vite,tailwind&theme=dark" alt="HTML, CSS, JavaScript, TypeScript, React, Next.js, Vite, Tailwind" />
 </p>
-
-`HTML` · `CSS` · `JavaScript` · `TypeScript` · `React` · `React Native` · `Next.js` · `Expo` · `Vite` · `Tailwind`  
-`TanStack Query` · `Zustand` · `React Hook Form` · `Zod`
 
 ### Back-end e dados
 
@@ -59,16 +54,11 @@ Vim do design e do front-end, e isso mudou o jeito como eu testo: além de checa
   <img src="https://skillicons.dev/icons?i=python,java,php,firebase,supabase,mysql,git,github,vercel&theme=dark" alt="Python, Java, PHP, Firebase, Supabase, MySQL, Git, GitHub, Vercel" />
 </p>
 
-`Python` · `Java` · `PHP` · `Firebase` · `Supabase` · `MySQL` · `Google Maps API` · `Git` · `GitHub` · `Vercel`
-
-### Produto, design e arte
+### Design e arte
 
 <p>
   <img src="https://skillicons.dev/icons?i=figma,ps,ai&theme=dark" alt="Figma, Photoshop, Illustrator" />
 </p>
-
-**Produto:** `Backlog` · `Sprints` · `User stories` · `Design system` · `Identidade visual` · `Protótipos em HTML`  
-**Arte e jogos:** `Figma` · `Photoshop` · `Illustrator` · `Krita` · `Construct 3` · `GameMaker`
 
 ---
 
